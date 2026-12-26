@@ -147,6 +147,7 @@ qa-risk-analyzer/
 - Integration with Jira/test management tools
 
 ## License
-MIT
+
+This project is licensed under the [MIT License](LICENSE).
 
 Part of integrated QA automation portfolio (github.com/ViviDickens)
